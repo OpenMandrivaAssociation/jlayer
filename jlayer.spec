@@ -1,7 +1,7 @@
 Name:		jlayer
 Summary:	Ogg Vorbis sound engine
 Version:	1.0.1
-Release:	4
+Release:	5
 License:	LGPLv2+
 Group:		Development/Java
 URL:		https://sourceforge.net/projects/javalayer/
